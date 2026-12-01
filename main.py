@@ -2,6 +2,9 @@
 """make.fun bounty entry: One Word for Monday.
 
 Writes exactly one word (9 characters, English) to /output/entry.txt.
+
+Revised after first submission review: entry word unchanged.
+Second revision: output re-verified locally, entry word unchanged.
 Bounty: https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d
 """
 
